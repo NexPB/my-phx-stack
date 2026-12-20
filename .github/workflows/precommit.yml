@@ -65,7 +65,7 @@ jobs:
 
       # Node and pnpm come from mise.toml, so Vite+ must not manage its own.
       - name: Set up Vite+
-        uses: voidzero-dev/setup-vp@68f39c78aaf39be468cabd2afb09c162574c84af # v1.21.2
+        uses: voidzero-dev/setup-vp@18364cd6654b7cbd8e66ce9e864c858e19681f28 # v1.23.1
         with:
           node-manager: false
           package-manager: false
