@@ -3,16 +3,17 @@
   "extends": ["config:recommended"],
   "enabledManagers": ["mix", "npm", "mise"],
   "labels": ["dependencies"],
-  "schedule": ["before 9am on Monday"],
+  "schedule": ["on Monday"],
   "timezone": "Asia/Tokyo",
   "dependencyDashboard": { "enabled": true },
   "minimumReleaseAgePackageManagerSync": true,
+  "lockFileMaintenance": { "enabled": true, "schedule": ["on Monday"] },
   "gitAuthor": "NexPB <lorenzo@nexp.be>",
   "packageRules": [
     {
-      "description": "Use replace strategy for all Mix deps (mix.lock has exact versions)",
+      "description": "Update mix.lock when mix.exs already allows the new version",
       "matchManagers": ["mix"],
-      "rangeStrategy": "replace"
+      "rangeStrategy": "update-lockfile"
     },
     {
       "description": "Group all Mix minor and patch updates into one weekly PR",
