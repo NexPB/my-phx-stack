@@ -1,0 +1,20 @@
+renovate.json
+  s_8a4e541fcbd61a::t_e634164f989fcd 8
+  s_8a4e541fcbd61a::t_d8421f3364109f 9,44-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c745763a3f4d88c3a8867fe737fd49494c734d01",
+  "prompts": {},
+  "sessions": {
+    "s_8a4e541fcbd61a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1fbbbc48-ebe0-4017-b92f-3316f3d90852",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "NexPB <lorenzo@nexp.be>"
+    }
+  }
+}
