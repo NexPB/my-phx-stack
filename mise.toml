@@ -1,5 +1,5 @@
 [tools]
-erlang = "29.1.2"
-elixir = "1.20.4"
-node = "24.22.0"
-pnpm = "12.11.2"
+erlang = "29.2.1"
+elixir = "1.20.5"
+node = "26.15.1"
+pnpm = "12.31.0"
